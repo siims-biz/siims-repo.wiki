@@ -5,3 +5,5 @@ The Wiki contains two pages
 * [Wiki-Home (this page)](https://github.com/siims-biz/siims-repo/wiki/Wiki-Home)
 * [First-Page](https://github.com/siims-biz/siims-repo/wiki/First-wiki-page)
 
+There is also a gist related with siims-biz:
+<script src="https://gist.github.com/siims-biz/ca2fa99cfc166f69a57d33c176ae91a8.js"></script>
